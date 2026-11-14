@@ -1,6 +1,10 @@
 [accessibility]
 ui_scale = 1.0
 
+[appearance]
+hide_logo = true
+password_style = "random"
+
 [audio]
 enable_sounds = false
 
@@ -63,6 +67,11 @@ refresh_minutes = 35
     color = "tertiary"
     type = "google"
 
+[clock]
+date_format = "%A %d %B %Y"
+enabled = true
+time_format = "{:%-I:%M %p}"
+
 [control_center]
 sidebar = "full"
 sidebar_section = "full"
@@ -85,6 +94,10 @@ width = 860
 
     [[control_center.shortcuts]]
     type = "caffeine"
+
+[cursor]
+size = 24
+theme = "Bibata-Rainbow-Modern"
 
 [desktop_widgets]
 enabled = false
@@ -112,20 +125,23 @@ smart_auto_hide = true
 [hooks]
 colors_changed = [ "~/.local/bin/fix-colors-hook" ]
 
-[idle.behavior.lock]
-action = "lock"
-enabled = true
-timeout = 600
+[idle]
+timeout = 300
 
-[idle.behavior.screen-off]
-action = "screen_off"
-enabled = true
-timeout = 720
+    [idle.behavior.lock]
+    action = "lock"
+    enabled = true
+    timeout = 600
 
-[idle.behavior.suspend]
-action = "suspend"
-enabled = true
-timeout = 900
+    [idle.behavior.screen-off]
+    action = "screen_off"
+    enabled = true
+    timeout = 720
+
+    [idle.behavior.suspend]
+    action = "suspend"
+    enabled = true
+    timeout = 900
 
 [location]
 address = "Monterrey"
@@ -136,7 +152,7 @@ edge_smoothness = 0.45
 enabled = true
 grace_period_seconds = 2
 monitors = [ "DP-1" ]
-transition = [ "disc", "honeycomb" ]
+transition = [ "crt", "disc", "golden", "honeycomb", "vortex" ]
 transition_duration = 1000
 
 [lockscreen_widgets]
@@ -227,6 +243,10 @@ background_opacity = 0.9
 offset_x = 8
 offset_y = 8
 position = "top_right"
+
+[output]
+name = "DP-1"
+refresh_rate = 120.0
 
 [plugin_settings."aristides/udiskie"]
 manager_open_near_click = true
@@ -354,7 +374,7 @@ edge_smoothness = 0.45
 enabled = true
 fill_mode = "stretch"
 per_monitor_directories = true
-transition = [ "disc", "honeycomb" ]
+transition = [ "crt", "disc", "golden", "honeycomb", "vortex" ]
 transition_duration = 3500
 transition_on_startup = true
 
