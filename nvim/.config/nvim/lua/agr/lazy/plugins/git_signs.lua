@@ -64,10 +64,6 @@ G.config = function ()
   map('n', '<leader>ghs', '<CMD>Gitsigns stage_hunk<CR>', desc_opts('Git stage hunk'))
   map('n', '<leader>ghu', '<CMD>Gitsigns undo_stage_hunk<CR>', desc_opts('Git unstage hunk'))
   map('n', '<leader>Gd', '<CMD>Gitsigns diffthis<CR>', desc_opts('Git view diff'))
-
-  local scrollbar = require 'scrollbar.handlers.gitsigns'
-
-  scrollbar.setup()
 end
 
 return G

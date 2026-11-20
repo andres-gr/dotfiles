@@ -8,21 +8,20 @@ S.config = function ()
   local colors = require 'agr.core.colors'
 
   scrollbar.setup {
-    excluded_buftypes = {
-      'nofile',
+    exclude = {
+      buftypes = {
+        'nofile',
+      },
+      filetypes = {
+        'alpha',
+        'neo-tree',
+        'neo-tree-popup',
+        'notify',
+        'sagarename',
+        'TelescopePrompt',
+      },
     },
-    excluded_filetypes = {
-      'alpha',
-      'neo-tree',
-      'neo-tree-popup',
-      'notify',
-      'sagarename',
-      'TelescopePrompt',
-    },
-    handle = {
-      color = colors.dracula_colors.menu,
-    },
-    handlers = {
+    providers = {
       gitsigns = true,
       search = true,
     },
@@ -33,6 +32,13 @@ S.config = function ()
       },
       Search = {
         highlight = 'CmpItemKindConstant',
+      },
+    },
+    scrollbar = {
+      thumb = {
+        highlight = {
+          fg = colors.dracula_colors.menu,
+        },
       },
     },
   }
