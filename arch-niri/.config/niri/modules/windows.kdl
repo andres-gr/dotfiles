@@ -108,8 +108,11 @@ window-rule {
 
     open-floating true
 }
+
+// Zen Browser rules
 window-rule {
     match app-id="zen"
+    match app-id="zen" title="Little Zen"
 
     default-column-width {
         proportion 0.5
@@ -117,6 +120,7 @@ window-rule {
     default-window-height {
         proportion 0.6
     }
+
     open-floating true
 }
 window-rule {
@@ -131,6 +135,7 @@ window-rule {
 
     open-floating false
 }
+
 window-rule {
     match app-id="com\\.mitchellh\\.ghostty" title="^System Update$"
 
