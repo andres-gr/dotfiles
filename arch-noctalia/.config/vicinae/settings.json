@@ -27,7 +27,8 @@
     },
     "compact_mode": {
       "enabled": true
-    }
+    },
+    "material": "blur"
   },
   "keybinds": {
     "toggle-action-panel": "alt+K"
